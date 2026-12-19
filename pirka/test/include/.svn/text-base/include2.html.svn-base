@@ -1,0 +1,15 @@
+<html>
+	<head>
+		<title> include2</title>
+	</head>
+
+	<Body>
+		インクルード2です。1
+		インクルード2です。2
+		インクルード2です。3
+		インクルード2です。4
+		<!--#include dir="./"  packege="j@.oarts" file="test1.html" -->
+		インクルード2です。5
+	</body>
+
+</html>

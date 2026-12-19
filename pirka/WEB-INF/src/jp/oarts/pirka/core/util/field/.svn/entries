@@ -1,0 +1,52 @@
+8
+
+dir
+98
+svn+ssh://syunji@svn.sourceforge.jp/svnroot/pirka/pirka/WEB-INF/src/jp/oarts/pirka/core/util/field
+svn+ssh://syunji@svn.sourceforge.jp/svnroot/pirka
+
+
+
+2007-05-21T08:11:49.054330Z
+5
+syunji
+
+
+svn:special svn:externals svn:needs-lock
+
+
+
+
+
+
+
+
+
+
+
+4cd1e5e9-342e-0410-81ee-ce14ddd86cb4
+
+FieldItem.java
+file
+
+
+
+
+2009-03-19T06:00:46.384558Z
+d716e585f72b6a78c78135cf61f01072
+2007-05-21T08:11:49.054330Z
+5
+syunji
+
+FieldCtrlItem.java
+file
+
+
+
+
+2009-03-19T06:00:46.384558Z
+bcad19a8da88188890b492cd3d609152
+2007-05-21T08:11:49.054330Z
+5
+syunji
+

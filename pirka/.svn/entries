@@ -1,0 +1,160 @@
+8
+
+dir
+98
+svn+ssh://syunji@svn.sourceforge.jp/svnroot/pirka/pirka
+svn+ssh://syunji@svn.sourceforge.jp/svnroot/pirka
+
+
+
+2007-08-27T06:38:52.333531Z
+98
+afurukawa
+has-props
+has-prop-mods
+svn:special svn:externals svn:needs-lock
+
+
+
+
+
+
+
+
+
+
+
+4cd1e5e9-342e-0410-81ee-ce14ddd86cb4
+
+test
+dir
+
+pirka.jar
+file
+101
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+deleted
+
+work
+dir
+
+.tomcatplugin
+file
+
+
+
+
+2009-03-19T06:00:56.579217Z
+205a5824dcd4ebcc9dfee5114f8ceedf
+2007-06-02T09:37:41.856216Z
+17
+syunji
+
+.project
+file
+
+
+
+
+2009-03-19T06:00:56.579217Z
+b069266f629d7bdf4f72e0a67ec26b2e
+2007-06-02T09:37:41.856216Z
+17
+syunji
+
+src
+dir
+
+WEB-INF
+dir
+
+css
+dir
+
+.classpath
+file
+
+
+
+
+2009-03-19T06:00:56.579217Z
+18aae6c855e19ecba489c88a5edbffb1
+2007-06-02T09:37:41.856216Z
+17
+syunji
+
+pirkaM.txt
+file
+
+
+
+
+2009-03-19T06:00:56.589232Z
+802abe0c32663c161041af37c015f7b2
+2007-05-21T08:11:49.054330Z
+5
+syunji
+
+Doc
+dir
+
+javadoc.xml
+file
+
+
+
+
+2009-03-19T06:00:56.589232Z
+c0837fa5ca9740c266ed8f83758e7e31
+2007-06-02T09:37:41.856216Z
+17
+syunji
+
+bin
+dir
+
+out.html
+file
+
+
+
+
+2009-03-19T06:00:56.589232Z
+e9dc9a4121e342cd33611dfbcec460b6
+2007-06-02T09:37:41.856216Z
+17
+syunji
+
+makePirkaJar.jardesc
+file
+
+
+
+
+2009-03-19T06:00:56.589232Z
+70c11897cb86b06fd3c9c659ff3a0cfb
+2007-05-25T09:11:01.968798Z
+13
+syunji
+
+.settings
+dir
+

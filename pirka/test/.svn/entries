@@ -1,0 +1,43 @@
+8
+
+dir
+98
+svn+ssh://syunji@svn.sourceforge.jp/svnroot/pirka/pirka/test
+svn+ssh://syunji@svn.sourceforge.jp/svnroot/pirka
+
+
+
+2007-08-27T06:38:52.333531Z
+98
+afurukawa
+
+
+svn:special svn:externals svn:needs-lock
+
+
+
+
+
+
+
+
+
+
+
+4cd1e5e9-342e-0410-81ee-ce14ddd86cb4
+
+include
+dir
+
+work1
+file
+
+
+
+
+2009-03-19T06:00:41.086940Z
+f831f6181a23740e1b84cb6c866480a3
+2007-08-27T06:38:52.333531Z
+98
+afurukawa
+

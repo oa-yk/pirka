@@ -1,0 +1,52 @@
+8
+
+dir
+98
+svn+ssh://syunji@svn.sourceforge.jp/svnroot/pirka/pirka/Doc/api/jp/oarts/pirka/test/app/class-use
+svn+ssh://syunji@svn.sourceforge.jp/svnroot/pirka
+
+
+
+2007-05-21T08:11:49.054330Z
+5
+syunji
+
+
+svn:special svn:externals svn:needs-lock
+
+
+
+
+
+
+
+
+
+
+
+4cd1e5e9-342e-0410-81ee-ce14ddd86cb4
+
+TestApp.html
+file
+
+
+
+
+2009-03-19T06:00:48.557683Z
+ec7bfb9d443e55588b5b37fb8653f64c
+2007-05-21T08:11:49.054330Z
+5
+syunji
+
+TestApp2.html
+file
+
+
+
+
+2009-03-19T06:00:48.567697Z
+adc787add3e2423788efbbdd53687400
+2007-05-21T08:11:49.054330Z
+5
+syunji
+

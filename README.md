@@ -56,4 +56,7 @@ pirka は、いくつかのフレームワークと自動生成ツールから�
 
 ## ライセンス
 
-ライセンスは未定です（未選定）。
+本ソフトウェアは GNU 劣等一般公衆利用許諾書（GNU Lesser General Public License）バージョン3 の下で公開されています。
+
+- `COPYING.LESSER` … LGPL バージョン3 の全文
+- `COPYING` … GPL バージョン3 の全文（LGPL バージョン3 はこれを参照します）
